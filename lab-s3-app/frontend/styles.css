@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background: #f0f2f5; margin: 0; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; }
+h1 { color: #232f3e; }
+.upload-box { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+button { background: #ff9900; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 16px; margin-left: 10px; }
+button:hover { background: #e88900; }
+#status { margin-top: 10px; color: #28a745; font-weight: bold; }
+#gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.card img { width: 100%; height: 160px; object-fit: cover; }
+.card button { width: 100%; border-radius: 0; background: #dc3545; }
+.card button:hover { background: #c82333; }
